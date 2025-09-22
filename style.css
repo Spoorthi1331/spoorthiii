@@ -1,0 +1,15 @@
+.head{
+    display: flex;
+    justify-self: space-evenly;
+}
+
+body{
+    padding-top: 65px;
+    color: rgb(36, 36, 36) ;
+}
+
+button{
+    height: 30px;
+    width: 90px;
+    color: lightskyblue;
+}
